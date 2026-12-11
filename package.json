@@ -22,7 +22,7 @@
     "react-bootstrap-icons": "^1.11.5",
     "react-dom": "^18.2.0",
     "sass": "^1.89.2",
-    "swiper": "^11.2.8"
+    "swiper": "^12.1.2"
   },
   "devDependencies": {
     "@types/node": "24.0.3",
